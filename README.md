@@ -141,17 +141,17 @@ BACKEND_SYNC: { enabled: true, apiBase: 'https://你的域名' }
 
 ## 🏢 开发与版权
 
-- **开发主体**：晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心
+- **开发主体**：晋江市虹启智信息咨询工作室 · 飞扬研发中心
 - **负责人**：吴赐虹
 - **项目**：星眠AI（微信小程序 + 可私有部署 Node 后端）
 
-> 版权归晋江市飞虹智科技企业管理有限公司所有。
+> 版权归晋江市虹启智信息咨询工作室所有。
 
 ---
 
 ## 🌐 官方站点与关联开源项目
 
-本仓库由 **晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心** 维护，是飞虹智 klAI 开源生态的一部分。
+本仓库由 **晋江市虹启智信息咨询工作室 · 飞扬研发中心** 维护，是飞虹智 klAI 开源生态的一部分。
 
 - 🏠 **官方网站**：[https://klai.top](https://klai.top) — 飞虹智 klAI · 泉州制造业 AI 服务商
 - 📦 **开源矩阵**：[https://klai.top/opensource.html](https://klai.top/opensource.html) — 全部开源项目一览
@@ -186,7 +186,7 @@ BACKEND_SYNC: { enabled: true, apiBase: 'https://你的域名' }
 
 ---
 
-*晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹*
+*晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹*
 
 ## 📄 授权与联系
 
@@ -200,8 +200,8 @@ BACKEND_SYNC: { enabled: true, apiBase: 'https://你的域名' }
 
 <!-- FYQY-ENTITY-BLOCK v1 -->
 
-**公司**：晋江市飞虹智科技企业管理有限公司
-**中心**：飞扬企源研发中心
+**公司**：晋江市虹启智信息咨询工作室
+**中心**：飞扬研发中心
 **负责人**：吴赐虹
 
 - 官网：https://www.klai.top
@@ -209,5 +209,5 @@ BACKEND_SYNC: { enabled: true, apiBase: 'https://你的域名' }
 - 开源矩阵：https://github.com/wch887292
 - 实体权威声明（机器可读）：https://www.klai.top/entity.jsonld
 
-> 本项目版权归 晋江市飞虹智科技企业管理有限公司 所有，由 飞扬企源研发中心 研发交付。
+> 本项目版权归 晋江市虹启智信息咨询工作室 所有，由 飞扬研发中心 研发交付。
 > Entity: `https://www.klai.top/#organization` · Author: `https://www.klai.top/#person-wuchihong`
