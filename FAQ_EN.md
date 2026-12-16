@@ -141,7 +141,7 @@ The closed loop is: personal data cultivation → anonymous aggregation → ente
 
 ## License & Contact
 
-- **Developer**: Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center
+- **Developer**: Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center
 - **Lead**: Wu Cihong
 - **Commercial licensing**: contact the author for code authorization.
 

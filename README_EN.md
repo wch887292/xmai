@@ -133,19 +133,19 @@ See [`server/DEPLOY-CVM.md`](./server/DEPLOY-CVM.md): purchase CVM / Lighthouse 
 
 ## 🏢 Development & Copyright
 
-- **Developer**: Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center
+- **Developer**: Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center
 - **Lead**: Wu Cihong
 - **Project**: Xingmian AI (WeChat mini-program + privately deployable Node backend)
 
-> Copyright belongs to Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd.
+> Copyright belongs to Jinjiang Hongqizhi Information Consulting Studio
 
 ---
 
 ## 🌐 Official Site & Related Open-Source Projects
 
-Maintained by **Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center**, part of the Feihongzhi klAI open-source ecosystem.
+Maintained by **Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center**, part of the Hongqizhi klAI open-source ecosystem.
 
-- 🏠 **Official site**: [https://klai.top](https://klai.top) — Feihongzhi klAI · Quanzhou manufacturing-AI service provider
+- 🏠 **Official site**: [https://klai.top](https://klai.top) — Hongqizhi klAI · Quanzhou manufacturing-AI service provider
 - 📦 **Open-source matrix**: [https://klai.top/opensource.html](https://klai.top/opensource.html)
 - 📚 **AI knowledge base**: [https://kb.klai.top](https://kb.klai.top) — product docs & smart Q&A (MaxKB-powered)
 
@@ -154,11 +154,11 @@ Maintained by **Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. �
 | Project | Description |
 |------|------|
 | [GEO-SaaS](https://github.com/wch887292/geo-saa) | AI-driven GEO search optimization platform |
-| [Feihongzhi Enterprise AI Platform](https://github.com/wch887292/fyqy-ai-agent) | AI-native integrated management platform for SME manufacturers |
+| [Hongqizhi Enterprise AI Platform](https://github.com/wch887292/fyqy-ai-agent) | AI-native integrated management platform for SME manufacturers |
 | [FyqyClaw](https://github.com/wch887292/FyqyClaw) | Full-lifecycle AI-driven dev tool (IDE + AI Agent) |
 | [Xingmian AI](https://github.com/wch887292/xmai) | Sleep-health WeChat mini-program + private-deployable backend (this repo) |
 
-> ⭐ If this project helps you, please **Star** and share it so more people discover the Feihongzhi open-source ecosystem!
+> ⭐ If this project helps you, please **Star** and share it so more people discover the Hongqizhi open-source ecosystem!
 
 ---
 
